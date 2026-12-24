@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دزاير ستور: متجر للتطبيقات الجزائرية بتنزيل مباشر ومراجعة قبل النشر">
+<meta name="theme-color" content="#F6F7F9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>دزاير ستور – متجر التطبيقات الجزائرية</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+</head>
+<body>
+<div class="band"><div class="wrap">
+<header>
+<div class="logo"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="logograd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17845A"/><stop offset="1" stop-color="#093B28"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#logograd)"/><path fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" d="M24 18 62 44Q68 48 68 55V68"/><path fill="#fff" d="M46 62H90L68 84Z"/><path stroke="#E5303A" stroke-width="10" stroke-linecap="round" d="M18 82H42"/></svg>دزاير ستور</div>
+<div class="hb"><button class="ghost" id="login">دخول</button><button class="ghost cta" id="acct">إنشاء حساب</button></div>
+
+</header>
+<section class="hero">
+<div class="sbox"><div class="search" role="search"><input id="q" type="search" placeholder="ابحث عن تطبيق..." aria-label="ابحث عن تطبيق" autocomplete="off"><button id="go">بحث</button></div>
+<div class="sug" id="sug" hidden><div class="sugt">تصفّح حسب الفئة</div><div class="sugl" id="chips" role="group" aria-label="الفئات"></div></div></div>
+</section>
+</div></div>
+<div class="wrap" id="home">
+<div class="bar"><span id="count"></span><span id="afil"></span></div>
+<main class="grid" id="grid"></main>
+<footer>دزاير ستور · نراجع كل تطبيق قبل نشره</footer>
+</div>
+<nav class="tabs" aria-label="التنقل">
+<button data-tab="apps" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg>تطبيقات</button>
+<button data-tab="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="gp" d="M7.5 3.8h9a5.5 5.5 0 0 1 5.4 4.6l1 6.6a3.7 3.7 0 0 1-6.3 3.1L14.6 15.8H9.4l-2 1.9A3.7 3.7 0 0 1 1.1 14.6l1-6.2a5.5 5.5 0 0 1 5.4-4.6z"/><path class="gk" d="M8 6.6v5.2M5.4 9.2h5.2"/><circle class="gd" cx="15.8" cy="8.4" r="1.4"/><circle class="gd" cx="18.6" cy="11.2" r="1.4"/></svg>ألعاب</button>
+<button data-tab="acc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg>حساب</button>
+</nav>
+<section id="page" hidden aria-label="الحساب">
+<div class="ptop"><button data-back aria-label="رجوع"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><b>حسابي</b></div>
+<div id="pbody"></div>
+</section>
+<dialog id="dlg"><button class="x" data-x aria-label="إغلاق">✕</button><div id="dbody"></div></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
